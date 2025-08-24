@@ -1,0 +1,22 @@
+{
+  "name": "orangehrm-cypress-tests",
+  "version": "1.0.0",
+  "description": "Cypress automation tests for OrangeHRM login feature",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "keywords": [
+    "cypress",
+    "orangehrm",
+    "automation",
+    "testing"
+  ],
+  "author": "Ras",
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "^13.6.2"
+  }
+}
